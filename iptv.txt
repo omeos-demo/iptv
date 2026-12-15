@@ -1,6 +1,80 @@
 默认分组,#genre#
 陕西卫视,http://stream.snrtv.com/sxbc-star-dtvxG4.m3u8
 农林卫视,http://stream.snrtv.com/sxbc-nl-lpFIVZ.m3u8
+CCTV1,http://194.147.100.152/jsy/p3.php?id=X-iMtc-wV2VOZnwD7_tV4A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV2,http://194.147.100.152/jsy/p3.php?id=skNHhnjDM0zv6aoLGME2cA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV3,http://194.147.100.152/jsy/p3.php?id=UWMl6__RTowc5jfaGB1JIA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV4,http://194.147.100.152/jsy/p3.php?id=DHCDctmPFxNLc0DA55CK2g&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV5,http://194.147.100.152/jsy/p3.php?id=uc6FSKZCdlGNDMczSvet6g&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV5+,http://194.147.100.152/jsy/p3.php?id=TlnxKIObEiDITXC0qtcjvQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV6,http://194.147.100.152/jsy/p3.php?id=oI_lhkfkinVQ-NLjs9T1rw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV7,http://194.147.100.152/jsy/p3.php?id=hnRT_AAa5iKrWjAmjXB41A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV8,http://194.147.100.152/jsy/p3.php?id=x79wP6Gxa1PPug-GYhlfhA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV9,http://194.147.100.152/jsy/p3.php?id=g5V0s10toGuF1WCYxx2s9w&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV10,http://194.147.100.152/jsy/p3.php?id=Ld5k5teuL5TCQ9YZx8_2Sg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV11,http://194.147.100.152/jsy/p3.php?id=hdTWtgSNmFC1sYy-1_bn7A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV12,http://194.147.100.152/jsy/p3.php?id=TFgPRqS7Cf9s8uV5_neVyw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV13,http://194.147.100.152/jsy/p3.php?id=IkvK73gxEnW4C7fgRwyfaA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV14,http://194.147.100.152/jsy/p3.php?id=AQld2UCmZ_p3dM4y35zX6A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV15,http://194.147.100.152/jsy/p3.php?id=GD4vhZjjA6YpTKxrvCxyeA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV16,http://194.147.100.152/jsy/p3.php?id=urfJJAXa_i6EtqIfn4FQMg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV17,http://194.147.100.152/jsy/p3.php?id=6FP7z3hP_pEJqg6j_wr6ew&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+北京卫视,http://194.147.100.152/jsy/p3.php?id=ha0GKBSIOjAJTgfJibGdng&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+东方卫视,http://194.147.100.152/jsy/p3.php?id=sr7WWDw4HKK9c9eXIr0Xjg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+江苏卫视,http://194.147.100.152/jsy/p3.php?id=rcCYZVuZgStfDEBznICqbg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+浙江卫视,http://194.147.100.152/jsy/p3.php?id=YD7Lxxn71vhnz_tqeLq8Gg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+广东卫视,http://194.147.100.152/jsy/p3.php?id=5Ip1ykgN-EBjp8uWS6nX0Q&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+湖南卫视,http://194.147.100.152/jsy/p3.php?id=nC46dw7_XguQmFrpoE5kmw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+天津卫视,http://194.147.100.152/jsy/p3.php?id=eHfsHtX-67gjiDMeToo-PQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+重庆卫视,http://194.147.100.152/jsy/p3.php?id=3ovLrD6qm2J_MJzaV2W-hw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+黑龙江卫视,http://194.147.100.152/jsy/p3.php?id=hQZTGxtpmgsTaXyoWmasTA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+吉林卫视,http://194.147.100.152/jsy/p3.php?id=uXrpupvIlGbCKn6XzyvAZg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+辽宁卫视,http://194.147.100.152/jsy/p3.php?id=Z3m8xO8RfNGS4YoZsGMjnQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+内蒙古卫视,http://194.147.100.152/jsy/p3.php?id=QSYfUrbCzBqMLC_8fzrCVQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+宁夏卫视,http://194.147.100.152/jsy/p3.php?id=Fz1hq2009aRAEnGuVjYn6g&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+甘肃卫视,http://194.147.100.152/jsy/p3.php?id=Isloe0G02-X0Z4xt49nJmA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+青海卫视,http://194.147.100.152/jsy/p3.php?id=dxqG8CYr8LsKvvb_f4N6yg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+陕西卫视,http://194.147.100.152/jsy/p3.php?id=nu84OlvFDFmnRrzpQqCDxw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+河北卫视,http://194.147.100.152/jsy/p3.php?id=aUc_8jf1ysoILOoLGzHKbA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+山西卫视,http://194.147.100.152/jsy/p3.php?id=xNDLorD5vvuJq_UfGFb9mg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+山东卫视,http://194.147.100.152/jsy/p3.php?id=oxAUaOKWBMzDwpZjI-Ud0g&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+安徽卫视,http://194.147.100.152/jsy/p3.php?id=WcOykm93r_TWDXrRXZcJoA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+河南卫视,http://194.147.100.152/jsy/p3.php?id=MUKgMxM0JhEVB1E0NEkPDQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+湖北卫视,http://194.147.100.152/jsy/p3.php?id=wkqmdsvfi3BTEetBM0ujdw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+江西卫视,http://194.147.100.152/jsy/p3.php?id=UzGrbx6hRt79TeM3ep6I3A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+东南卫视,http://194.147.100.152/jsy/p3.php?id=JoWsTF5uP5vdcpg4XFBNyQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+深圳卫视,http://194.147.100.152/jsy/p3.php?id=XnZyzzVRhI-vZwUe9c4Gug&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+广西卫视,http://194.147.100.152/jsy/p3.php?id=7FMNKovzA702-P7wrURU5Q&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+云南卫视,http://194.147.100.152/jsy/p3.php?id=9WSKeZGKGVtPxCunJ0lGvQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+贵州卫视,http://194.147.100.152/jsy/p3.php?id=bvL6EyiNZDv_efQmRE07ow&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+四川卫视,http://194.147.100.152/jsy/p3.php?id=tK6cMZCdS9owF34KrTmuXw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+新疆卫视,http://194.147.100.152/jsy/p3.php?id=3lUyRiuj6pVsO9gG2gzh5A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+兵团卫视,http://194.147.100.152/jsy/p3.php?id=YrasXwljgQvzlGbfhaXNlA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+西藏卫视,http://194.147.100.152/jsy/p3.php?id=5DDtBFlhQ6saGndpiYQEWA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+海南卫视,http://194.147.100.152/jsy/p3.php?id=EyCxIPAtN6qeQrxneDrJcA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-1 HD,http://194.147.100.152/jsy/p3.php/?id=mUjHVFBSagu0mfKK-4pALA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-2 HD,http://194.147.100.152/jsy/p3.php/?id=4qEeoyi6tvQ4R9StCLPW0A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-3 HD,http://194.147.100.152/jsy/p3.php/?id=7iMQB7F2oXAhuP8u7o7tmg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-4 HD,http://194.147.100.152/jsy/p3.php/?id=rxsmpe3y95y7SEX7ixCIBw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-5 HD,http://194.147.100.152/jsy/p3.php/?id=gxTdbKl7AHnm53xJ8UHcNw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-6 HD,http://194.147.100.152/jsy/p3.php/?id=QBiPoAyOjwun-9bSs1Vjhw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-7 HD,http://194.147.100.152/jsy/p3.php/?id=3Kd9mOLsIpCueQoG_-j-6w&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-8 HD,http://194.147.100.152/jsy/p3.php/?id=29wyAbBUcAPYAiUTyTVf4w&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-9 HD,http://194.147.100.152/jsy/p3.php/?id=STr3ZjEnGg9-C3uovoYxvA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-10 HD,http://194.147.100.152/jsy/p3.php/?id=MsDNTgSFMgOVCSHAmQwftA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-11 HD,http://194.147.100.152/jsy/p3.php/?id=4dk4yXD5Fe6Y_V7q82-SnA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-12 HD,http://194.147.100.152/jsy/p3.php/?id=-BudtFhN1-LU80RbtMd48A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-13 HD,http://194.147.100.152/jsy/p3.php/?id=VWhlr3DFjTUjUjzbhNzX7A&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-14 HD,http://194.147.100.152/jsy/p3.php/?id=uMGzXtYRb_GSmbEWQf66qA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-15 HD,http://194.147.100.152/jsy/p3.php/?id=lV_C4oa6_jRP6nV-iTsoAw&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-16 HD,http://194.147.100.152/jsy/p3.php/?id=wy6AEL38ZjgKKThwWdexpQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-17 HD,http://194.147.100.152/jsy/p3.php/?id=wDvswG3UlcpA_KRyl2FiXA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-5+HD,http://194.147.100.152/jsy/p3.php/?id=L7UDAXfjgEy_JaJrJArOtA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CHC影迷電影,http://194.147.100.152/jsy/p3.php/?id=PZmHDDXEKbvS8_Sg17FVrQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CHC家庭影院,http://194.147.100.152/jsy/p3.php/?id=RytvmxS05T3KkD2mHltzVQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CHC動作電影,http://194.147.100.152/jsy/p3.php/?id=ZJYZa5VbQA44BzGzf_dHNg&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-5+,http://194.147.100.152/jsy/p3.php/?id=L7UDAXfjgEy_JaJrJArOtA&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
+CCTV-16,http://194.147.100.152/jsy/p3.php/?id=wy6AEL38ZjgKKThwWdexpQ&uid=l1.zpzomQqIf3fx72E6zSn0MCQwky7HLrkNmg7NB1ZwxfWivhGBoi0
 CCTV1,https://itv.1920.qzz.io/api/ysp.php?id=cctv1
 CCTV2,https://itv.1920.qzz.io/api/ysp.php?id=cctv2
 CCTV3,https://itv.1920.qzz.io/api/ysp.php?id=cctv3
@@ -48,68 +122,124 @@ CCTV17,https://itv.1920.qzz.io/api/ysp.php?id=cctv17
 青海卫视,https://itv.1920.qzz.io/api/ysp.php?id=qhws
 西藏卫视,https://itv.1920.qzz.io/api/ysp.php?id=xzws
 CCTV-1 综合,http://cdn.omeo.top/ysp.php?pid=600001859&defn=fhd&proxy=1
+CCTV-1 综合,http://cdn.omeo.top/_/ysp/cctv1.m3u8
 CCTV-2 财经,http://cdn.omeo.top/ysp.php?pid=600001800&defn=fhd&proxy=1
+CCTV-2 财经,http://cdn.omeo.top/_/ysp/cctv2.m3u8
 CCTV-3 综艺,http://cdn.omeo.top/ysp.php?pid=600001801&defn=fhd&proxy=1
+CCTV-3 综艺,http://cdn.omeo.top/_/ysp/cctv3.m3u8
 CCTV-4 中文国际,http://cdn.omeo.top/ysp.php?pid=600001814&defn=fhd&proxy=1
-CCTV-5 体育,http://cdn.omeo.top/mg/138636138/641886683
+CCTV-4 中文国际,http://cdn.omeo.top/_/ysp/cctv4.m3u8
+CCTV-5 体育,http://cdn.omeo.top/_/mg/138636138/641886683
 CCTV-5 体育,http://cdn.omeo.top/ysp.php?pid=600001818&defn=fhd&proxy=1
-CCTV-5+ 体育赛事,http://cdn.omeo.top/mg/138636138/641886773
+CCTV-5 体育,http://cdn.omeo.top/_/ysp/cctv5.m3u8
+CCTV-5+ 体育赛事,http://cdn.omeo.top/_/mg/138636138/641886773
 CCTV-5+ 体育赛事,http://cdn.omeo.top/ysp.php?pid=600001817&defn=fhd&proxy=1
+CCTV-5+ 体育赛事,http://cdn.omeo.top/_/ysp/cctv5p.m3u8
 CCTV-6 电影,http://cdn.omeo.top/ysp.php?pid=600108442&defn=fhd&proxy=1
+CCTV-6 电影,http://cdn.omeo.top/_/ysp/cctv6.m3u8
 CCTV-7 国防军事,http://cdn.omeo.top/ysp.php?pid=600004092&defn=fhd&proxy=1
+CCTV-7 国防军事,http://cdn.omeo.top/_/ysp/cctv7.m3u8
 CCTV-8 电视剧,http://cdn.omeo.top/ysp.php?pid=600001803&defn=fhd&proxy=1
+CCTV-8 电视剧,http://cdn.omeo.top/_/ysp/cctv8.m3u8
 CCTV-9 纪录,http://cdn.omeo.top/ysp.php?pid=600004078&defn=fhd&proxy=1
+CCTV-9 纪录,http://cdn.omeo.top/_/ysp/cctv9.m3u8
 CCTV-10 科教,http://cdn.omeo.top/ysp.php?pid=600001805&defn=fhd&proxy=1
+CCTV-10 科教,http://cdn.omeo.top/_/ysp/cctv10.m3u8
 CCTV-11 戏曲,http://cdn.omeo.top/ysp.php?pid=600001806&defn=fhd&proxy=1
+CCTV-11 戏曲,http://cdn.omeo.top/_/ysp/cctv11.m3u8
 CCTV-12 社会与法,http://cdn.omeo.top/ysp.php?pid=600001807&defn=fhd&proxy=1
+CCTV-12 社会与法,http://cdn.omeo.top/_/ysp/cctv12.m3u8
 CCTV-13 新闻,http://cdn.omeo.top/ysp.php?pid=600001811&defn=fhd&proxy=1
+CCTV-13 新闻,http://cdn.omeo.top/_/ysp/cctv13.m3u8
 CCTV-14 少儿,http://cdn.omeo.top/ysp.php?pid=600001809&defn=fhd&proxy=1
+CCTV-14 少儿,http://cdn.omeo.top/_/ysp/cctv14.m3u8
 CCTV-15 音乐,http://cdn.omeo.top/ysp.php?pid=600001815&defn=fhd&proxy=1
+CCTV-15 音乐,http://cdn.omeo.top/_/ysp/cctv15.m3u8
 CCTV-16 奥林匹克,http://cdn.omeo.top/ysp.php?pid=600098637&defn=fhd&proxy=1
+CCTV-16 奥林匹克,http://cdn.omeo.top/_/ysp/cctv16.m3u8
 CCTV-17 农业农村,http://cdn.omeo.top/ysp.php?pid=600001810&defn=fhd&proxy=1
+CCTV-17 农业农村,http://cdn.omeo.top/_/ysp/cctv17.m3u8
 CETV-1,http://cdn.omeo.top/ysp.php?pid=600171827&defn=fhd&proxy=1
+CETV-1,http://cdn.omeo.top/_/ysp/cetv1.m3u8
 CGTN,http://cdn.omeo.top/ysp.php?pid=600014550&defn=fhd&proxy=1
+CGTN,http://cdn.omeo.top/_/ysp/cgtn.m3u8
 CGTN 俄语,http://cdn.omeo.top/ysp.php?pid=600084758&defn=fhd&proxy=1
+CGTN 俄语,http://cdn.omeo.top/_/ysp/cgtnru.m3u8
 CGTN 法语,http://cdn.omeo.top/ysp.php?pid=600084704&defn=fhd&proxy=1
+CGTN 法语,http://cdn.omeo.top/_/ysp/cgtnfr.m3u8
 CGTN 纪录,http://cdn.omeo.top/ysp.php?pid=600084781&defn=fhd&proxy=1
+CGTN 纪录,http://cdn.omeo.top/_/ysp/cgtndoc.m3u8
 CGTN 西语,http://cdn.omeo.top/ysp.php?pid=600084744&defn=fhd&proxy=1
+CGTN 西语,http://cdn.omeo.top/_/ysp/cgtnes.m3u8
 CGTN 阿语,http://cdn.omeo.top/ysp.php?pid=600084782&defn=fhd&proxy=1
+CGTN 阿语,http://cdn.omeo.top/_/ysp/cgtnar.m3u8
 东南卫视,http://cdn.omeo.top/ysp.php?pid=600002484&defn=fhd&proxy=1
+东南卫视,http://cdn.omeo.top/_/ysp/dnws.m3u8
 东方卫视,http://cdn.omeo.top/ysp.php?pid=600002483&defn=fhd&proxy=1
+东方卫视,http://cdn.omeo.top/_/ysp/dfws.m3u8
 云南卫视,http://cdn.omeo.top/ysp.php?pid=600190402&defn=fhd&proxy=1
+云南卫视,http://cdn.omeo.top/_/ysp/ynws.m3u8
 内蒙古卫视,http://cdn.omeo.top/ysp.php?pid=600190401&defn=fhd&proxy=1
+内蒙古卫视,http://cdn.omeo.top/_/ysp/nmgws.m3u8
 北京卫视,http://cdn.omeo.top/ysp.php?pid=600002309&defn=fhd&proxy=1
+北京卫视,http://cdn.omeo.top/_/ysp/bjws.m3u8
 吉林卫视,http://cdn.omeo.top/ysp.php?pid=600190405&defn=fhd&proxy=1
+吉林卫视,http://cdn.omeo.top/_/ysp/jlws.m3u8
 四川卫视,http://cdn.omeo.top/ysp.php?pid=600002516&defn=fhd&proxy=1
+四川卫视,http://cdn.omeo.top/_/ysp/scws.m3u8
 天津卫视,http://cdn.omeo.top/ysp.php?pid=600152137&defn=fhd&proxy=1
+天津卫视,http://cdn.omeo.top/_/ysp/tjws.m3u8
 宁夏卫视,http://cdn.omeo.top/ysp.php?pid=600190737&defn=fhd&proxy=1
+宁夏卫视,http://cdn.omeo.top/_/ysp/nxws.m3u8
 安徽卫视,http://cdn.omeo.top/ysp.php?pid=600002532&defn=fhd&proxy=1
+安徽卫视,http://cdn.omeo.top/_/ysp/ahws.m3u8
 山东卫视,http://cdn.omeo.top/ysp.php?pid=600002513&defn=fhd&proxy=1
+山东卫视,http://cdn.omeo.top/_/ysp/sdws.m3u8
 山西卫视,http://cdn.omeo.top/ysp.php?pid=600190407&defn=fhd&proxy=1
+山西卫视,http://cdn.omeo.top/_/ysp/shanxiws.m3u8
 广东卫视,http://cdn.omeo.top/ysp.php?pid=600002485&defn=fhd&proxy=1
+广东卫视,http://cdn.omeo.top/_/ysp/gdws.m3u8
 广西卫视,http://cdn.omeo.top/ysp.php?pid=600002509&defn=fhd&proxy=1
+广西卫视,http://cdn.omeo.top/_/ysp/gxws.m3u8
 新疆卫视,http://cdn.omeo.top/ysp.php?pid=600152138&defn=fhd&proxy=1
+新疆卫视,http://cdn.omeo.top/_/ysp/xjws.m3u8
 江苏卫视,http://cdn.omeo.top/ysp.php?pid=600002521&defn=fhd&proxy=1
+江苏卫视,http://cdn.omeo.top/_/ysp/jsws.m3u8
 江西卫视,http://cdn.omeo.top/ysp.php?pid=600002503&defn=fhd&proxy=1
+江西卫视,http://cdn.omeo.top/_/ysp/jxws.m3u8
 河北卫视,http://cdn.omeo.top/ysp.php?pid=600002493&defn=fhd&proxy=1
+河北卫视,http://cdn.omeo.top/_/ysp/hebws.m3u8
 河南卫视,http://cdn.omeo.top/ysp.php?pid=600002525&defn=fhd&proxy=1
+河南卫视,http://cdn.omeo.top/_/ysp/henanws.m3u8
 浙江卫视,http://cdn.omeo.top/ysp.php?pid=600002520&defn=fhd&proxy=1
+浙江卫视,http://cdn.omeo.top/_/ysp/zjws.m3u8
 海南卫视,http://cdn.omeo.top/ysp.php?pid=600002506&defn=fhd&proxy=1
+海南卫视,http://cdn.omeo.top/_/ysp/hainanws.m3u8
 深圳卫视,http://cdn.omeo.top/ysp.php?pid=600002481&defn=fhd&proxy=1
+深圳卫视,http://cdn.omeo.top/_/ysp/szws.m3u8
 湖北卫视,http://cdn.omeo.top/ysp.php?pid=600002508&defn=fhd&proxy=1
+湖北卫视,http://cdn.omeo.top/_/ysp/hbws.m3u8
 湖南卫视,http://cdn.omeo.top/ysp.php?pid=600002475&defn=fhd&proxy=1
+湖南卫视,http://cdn.omeo.top/_/ysp/hnws.m3u8
 甘肃卫视,http://cdn.omeo.top/ysp.php?pid=600190408&defn=fhd&proxy=1
+甘肃卫视,http://cdn.omeo.top/_/ysp/gsws.m3u8
 西藏卫视,http://cdn.omeo.top/ysp.php?pid=600190403&defn=fhd&proxy=1
+西藏卫视,http://cdn.omeo.top/_/ysp/xizangws.m3u8
 贵州卫视,http://cdn.omeo.top/ysp.php?pid=600002490&defn=fhd&proxy=1
+贵州卫视,http://cdn.omeo.top/_/ysp/gzws.m3u8
 辽宁卫视,http://cdn.omeo.top/ysp.php?pid=600002505&defn=fhd&proxy=1
+辽宁卫视,http://cdn.omeo.top/_/ysp/lnws.m3u8
 重庆卫视,http://cdn.omeo.top/ysp.php?pid=600002531&defn=fhd&proxy=1
+重庆卫视,http://cdn.omeo.top/_/ysp/cqws.m3u8
 陕西卫视,http://cdn.omeo.top/ysp.php?pid=600190400&defn=fhd&proxy=1
+陕西卫视,http://cdn.omeo.top/_/ysp/saxws.m3u8
 青海卫视,http://cdn.omeo.top/ysp.php?pid=600190406&defn=fhd&proxy=1
+青海卫视,http://cdn.omeo.top/_/ysp/qhws.m3u8
 黑龙江卫视,http://cdn.omeo.top/ysp.php?pid=600002498&defn=fhd&proxy=1
-
+黑龙江卫视,http://cdn.omeo.top/_/ysp/hljws.m3u8
 服务状态,#genre#
-更新时间｜2026-12-15T22:06:45+0800,webview://javascript:void(0);
-请求时间｜2026-12-15T22:07:22+0800,webview://javascript:void(0);
+更新时间｜2026-12-15T23:08:06+0800,webview://javascript:void(0);
+请求时间｜2026-12-15T23:08:38+0800,webview://javascript:void(0);
 请求地址｜::1,webview://javascript:void(0);
 推荐应用｜天光云影,webview://https://t.me/mytv_android_release
 推荐应用｜电视直播,webview://https://github.com/mytv-android/mytv-android/releases/tag/V2.0.0.200#webview://https://t.me/mytv_android_channel
