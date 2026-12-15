@@ -9,7 +9,6 @@ CCTV6,https://itv.1920.qzz.io/api/ysp.php?id=cctv6
 CCTV7,https://itv.1920.qzz.io/api/ysp.php?id=cctv7
 CCTV8,https://itv.1920.qzz.io/api/ysp.php?id=cctv8
 CCTV9,https://itv.1920.qzz.io/api/ysp.php?id=cctv9
-CCTV10,https://itv.1920.qzz.io/api/ysp.php?id=cctv10
 CCTV11,https://itv.1920.qzz.io/api/ysp.php?id=cctv11
 CCTV12,https://itv.1920.qzz.io/api/ysp.php?id=cctv12
 CCTV13,https://itv.1920.qzz.io/api/ysp.php?id=cctv13
@@ -47,70 +46,69 @@ CCTV17,https://itv.1920.qzz.io/api/ysp.php?id=cctv17
 山西卫视,https://itv.1920.qzz.io/api/ysp.php?id=shanxiws2
 陕西卫视,https://itv.1920.qzz.io/api/ysp.php?id=shanxiws
 青海卫视,https://itv.1920.qzz.io/api/ysp.php?id=qhws
-新疆卫视,https://itv.1920.qzz.io/api/ysp.php?id=xjws
 西藏卫视,https://itv.1920.qzz.io/api/ysp.php?id=xzws
-CCTV-1 综合,http://cdn.omeo.top/ysp.php?pid=600001859&defn=fhd&proxy=0
-CCTV-2 财经,http://cdn.omeo.top/ysp.php?pid=600001800&defn=fhd&proxy=0
-CCTV-3 综艺,http://cdn.omeo.top/ysp.php?pid=600001801&defn=fhd&proxy=0
-CCTV-4 中文国际,http://cdn.omeo.top/ysp.php?pid=600001814&defn=fhd&proxy=0
+CCTV-1 综合,http://cdn.omeo.top/ysp.php?pid=600001859&defn=fhd&proxy=1
+CCTV-2 财经,http://cdn.omeo.top/ysp.php?pid=600001800&defn=fhd&proxy=1
+CCTV-3 综艺,http://cdn.omeo.top/ysp.php?pid=600001801&defn=fhd&proxy=1
+CCTV-4 中文国际,http://cdn.omeo.top/ysp.php?pid=600001814&defn=fhd&proxy=1
 CCTV-5 体育,http://cdn.omeo.top/mg/138636138/641886683
-CCTV-5 体育,http://cdn.omeo.top/ysp.php?pid=600001818&defn=fhd&proxy=0
+CCTV-5 体育,http://cdn.omeo.top/ysp.php?pid=600001818&defn=fhd&proxy=1
 CCTV-5+ 体育赛事,http://cdn.omeo.top/mg/138636138/641886773
-CCTV-5+ 体育赛事,http://cdn.omeo.top/ysp.php?pid=600001817&defn=fhd&proxy=0
-CCTV-6 电影,http://cdn.omeo.top/ysp.php?pid=600108442&defn=fhd&proxy=0
-CCTV-7 国防军事,http://cdn.omeo.top/ysp.php?pid=600004092&defn=fhd&proxy=0
-CCTV-8 电视剧,http://cdn.omeo.top/ysp.php?pid=600001803&defn=fhd&proxy=0
-CCTV-9 纪录,http://cdn.omeo.top/ysp.php?pid=600004078&defn=fhd&proxy=0
-CCTV-10 科教,http://cdn.omeo.top/ysp.php?pid=600001805&defn=fhd&proxy=0
-CCTV-11 戏曲,http://cdn.omeo.top/ysp.php?pid=600001806&defn=fhd&proxy=0
-CCTV-12 社会与法,http://cdn.omeo.top/ysp.php?pid=600001807&defn=fhd&proxy=0
-CCTV-13 新闻,http://cdn.omeo.top/ysp.php?pid=600001811&defn=fhd&proxy=0
-CCTV-14 少儿,http://cdn.omeo.top/ysp.php?pid=600001809&defn=fhd&proxy=0
-CCTV-15 音乐,http://cdn.omeo.top/ysp.php?pid=600001815&defn=fhd&proxy=0
-CCTV-16 奥林匹克,http://cdn.omeo.top/ysp.php?pid=600098637&defn=fhd&proxy=0
-CCTV-17 农业农村,http://cdn.omeo.top/ysp.php?pid=600001810&defn=fhd&proxy=0
-CETV-1,http://cdn.omeo.top/ysp.php?pid=600171827&defn=fhd&proxy=0
-CGTN,http://cdn.omeo.top/ysp.php?pid=600014550&defn=fhd&proxy=0
-CGTN 俄语,http://cdn.omeo.top/ysp.php?pid=600084758&defn=fhd&proxy=0
-CGTN 法语,http://cdn.omeo.top/ysp.php?pid=600084704&defn=fhd&proxy=0
-CGTN 纪录,http://cdn.omeo.top/ysp.php?pid=600084781&defn=fhd&proxy=0
-CGTN 西语,http://cdn.omeo.top/ysp.php?pid=600084744&defn=fhd&proxy=0
-CGTN 阿语,http://cdn.omeo.top/ysp.php?pid=600084782&defn=fhd&proxy=0
-东南卫视,http://cdn.omeo.top/ysp.php?pid=600002484&defn=fhd&proxy=0
-东方卫视,http://cdn.omeo.top/ysp.php?pid=600002483&defn=fhd&proxy=0
-云南卫视,http://cdn.omeo.top/ysp.php?pid=600190402&defn=fhd&proxy=0
-内蒙古卫视,http://cdn.omeo.top/ysp.php?pid=600190401&defn=fhd&proxy=0
-北京卫视,http://cdn.omeo.top/ysp.php?pid=600002309&defn=fhd&proxy=0
-吉林卫视,http://cdn.omeo.top/ysp.php?pid=600190405&defn=fhd&proxy=0
-四川卫视,http://cdn.omeo.top/ysp.php?pid=600002516&defn=fhd&proxy=0
-天津卫视,http://cdn.omeo.top/ysp.php?pid=600152137&defn=fhd&proxy=0
-宁夏卫视,http://cdn.omeo.top/ysp.php?pid=600190737&defn=fhd&proxy=0
-安徽卫视,http://cdn.omeo.top/ysp.php?pid=600002532&defn=fhd&proxy=0
-山东卫视,http://cdn.omeo.top/ysp.php?pid=600002513&defn=fhd&proxy=0
-山西卫视,http://cdn.omeo.top/ysp.php?pid=600190407&defn=fhd&proxy=0
-广东卫视,http://cdn.omeo.top/ysp.php?pid=600002485&defn=fhd&proxy=0
-广西卫视,http://cdn.omeo.top/ysp.php?pid=600002509&defn=fhd&proxy=0
-新疆卫视,http://cdn.omeo.top/ysp.php?pid=600152138&defn=fhd&proxy=0
-江苏卫视,http://cdn.omeo.top/ysp.php?pid=600002521&defn=fhd&proxy=0
-江西卫视,http://cdn.omeo.top/ysp.php?pid=600002503&defn=fhd&proxy=0
-河北卫视,http://cdn.omeo.top/ysp.php?pid=600002493&defn=fhd&proxy=0
-河南卫视,http://cdn.omeo.top/ysp.php?pid=600002525&defn=fhd&proxy=0
-浙江卫视,http://cdn.omeo.top/ysp.php?pid=600002520&defn=fhd&proxy=0
-海南卫视,http://cdn.omeo.top/ysp.php?pid=600002506&defn=fhd&proxy=0
-深圳卫视,http://cdn.omeo.top/ysp.php?pid=600002481&defn=fhd&proxy=0
-湖北卫视,http://cdn.omeo.top/ysp.php?pid=600002508&defn=fhd&proxy=0
-湖南卫视,http://cdn.omeo.top/ysp.php?pid=600002475&defn=fhd&proxy=0
-甘肃卫视,http://cdn.omeo.top/ysp.php?pid=600190408&defn=fhd&proxy=0
-西藏卫视,http://cdn.omeo.top/ysp.php?pid=600190403&defn=fhd&proxy=0
-贵州卫视,http://cdn.omeo.top/ysp.php?pid=600002490&defn=fhd&proxy=0
-辽宁卫视,http://cdn.omeo.top/ysp.php?pid=600002505&defn=fhd&proxy=0
-重庆卫视,http://cdn.omeo.top/ysp.php?pid=600002531&defn=fhd&proxy=0
-陕西卫视,http://cdn.omeo.top/ysp.php?pid=600190400&defn=fhd&proxy=0
-青海卫视,http://cdn.omeo.top/ysp.php?pid=600190406&defn=fhd&proxy=0
-黑龙江卫视,http://cdn.omeo.top/ysp.php?pid=600002498&defn=fhd&proxy=0
+CCTV-5+ 体育赛事,http://cdn.omeo.top/ysp.php?pid=600001817&defn=fhd&proxy=1
+CCTV-6 电影,http://cdn.omeo.top/ysp.php?pid=600108442&defn=fhd&proxy=1
+CCTV-7 国防军事,http://cdn.omeo.top/ysp.php?pid=600004092&defn=fhd&proxy=1
+CCTV-8 电视剧,http://cdn.omeo.top/ysp.php?pid=600001803&defn=fhd&proxy=1
+CCTV-9 纪录,http://cdn.omeo.top/ysp.php?pid=600004078&defn=fhd&proxy=1
+CCTV-10 科教,http://cdn.omeo.top/ysp.php?pid=600001805&defn=fhd&proxy=1
+CCTV-11 戏曲,http://cdn.omeo.top/ysp.php?pid=600001806&defn=fhd&proxy=1
+CCTV-12 社会与法,http://cdn.omeo.top/ysp.php?pid=600001807&defn=fhd&proxy=1
+CCTV-13 新闻,http://cdn.omeo.top/ysp.php?pid=600001811&defn=fhd&proxy=1
+CCTV-14 少儿,http://cdn.omeo.top/ysp.php?pid=600001809&defn=fhd&proxy=1
+CCTV-15 音乐,http://cdn.omeo.top/ysp.php?pid=600001815&defn=fhd&proxy=1
+CCTV-16 奥林匹克,http://cdn.omeo.top/ysp.php?pid=600098637&defn=fhd&proxy=1
+CCTV-17 农业农村,http://cdn.omeo.top/ysp.php?pid=600001810&defn=fhd&proxy=1
+CETV-1,http://cdn.omeo.top/ysp.php?pid=600171827&defn=fhd&proxy=1
+CGTN,http://cdn.omeo.top/ysp.php?pid=600014550&defn=fhd&proxy=1
+CGTN 俄语,http://cdn.omeo.top/ysp.php?pid=600084758&defn=fhd&proxy=1
+CGTN 法语,http://cdn.omeo.top/ysp.php?pid=600084704&defn=fhd&proxy=1
+CGTN 纪录,http://cdn.omeo.top/ysp.php?pid=600084781&defn=fhd&proxy=1
+CGTN 西语,http://cdn.omeo.top/ysp.php?pid=600084744&defn=fhd&proxy=1
+CGTN 阿语,http://cdn.omeo.top/ysp.php?pid=600084782&defn=fhd&proxy=1
+东南卫视,http://cdn.omeo.top/ysp.php?pid=600002484&defn=fhd&proxy=1
+东方卫视,http://cdn.omeo.top/ysp.php?pid=600002483&defn=fhd&proxy=1
+云南卫视,http://cdn.omeo.top/ysp.php?pid=600190402&defn=fhd&proxy=1
+内蒙古卫视,http://cdn.omeo.top/ysp.php?pid=600190401&defn=fhd&proxy=1
+北京卫视,http://cdn.omeo.top/ysp.php?pid=600002309&defn=fhd&proxy=1
+吉林卫视,http://cdn.omeo.top/ysp.php?pid=600190405&defn=fhd&proxy=1
+四川卫视,http://cdn.omeo.top/ysp.php?pid=600002516&defn=fhd&proxy=1
+天津卫视,http://cdn.omeo.top/ysp.php?pid=600152137&defn=fhd&proxy=1
+宁夏卫视,http://cdn.omeo.top/ysp.php?pid=600190737&defn=fhd&proxy=1
+安徽卫视,http://cdn.omeo.top/ysp.php?pid=600002532&defn=fhd&proxy=1
+山东卫视,http://cdn.omeo.top/ysp.php?pid=600002513&defn=fhd&proxy=1
+山西卫视,http://cdn.omeo.top/ysp.php?pid=600190407&defn=fhd&proxy=1
+广东卫视,http://cdn.omeo.top/ysp.php?pid=600002485&defn=fhd&proxy=1
+广西卫视,http://cdn.omeo.top/ysp.php?pid=600002509&defn=fhd&proxy=1
+新疆卫视,http://cdn.omeo.top/ysp.php?pid=600152138&defn=fhd&proxy=1
+江苏卫视,http://cdn.omeo.top/ysp.php?pid=600002521&defn=fhd&proxy=1
+江西卫视,http://cdn.omeo.top/ysp.php?pid=600002503&defn=fhd&proxy=1
+河北卫视,http://cdn.omeo.top/ysp.php?pid=600002493&defn=fhd&proxy=1
+河南卫视,http://cdn.omeo.top/ysp.php?pid=600002525&defn=fhd&proxy=1
+浙江卫视,http://cdn.omeo.top/ysp.php?pid=600002520&defn=fhd&proxy=1
+海南卫视,http://cdn.omeo.top/ysp.php?pid=600002506&defn=fhd&proxy=1
+深圳卫视,http://cdn.omeo.top/ysp.php?pid=600002481&defn=fhd&proxy=1
+湖北卫视,http://cdn.omeo.top/ysp.php?pid=600002508&defn=fhd&proxy=1
+湖南卫视,http://cdn.omeo.top/ysp.php?pid=600002475&defn=fhd&proxy=1
+甘肃卫视,http://cdn.omeo.top/ysp.php?pid=600190408&defn=fhd&proxy=1
+西藏卫视,http://cdn.omeo.top/ysp.php?pid=600190403&defn=fhd&proxy=1
+贵州卫视,http://cdn.omeo.top/ysp.php?pid=600002490&defn=fhd&proxy=1
+辽宁卫视,http://cdn.omeo.top/ysp.php?pid=600002505&defn=fhd&proxy=1
+重庆卫视,http://cdn.omeo.top/ysp.php?pid=600002531&defn=fhd&proxy=1
+陕西卫视,http://cdn.omeo.top/ysp.php?pid=600190400&defn=fhd&proxy=1
+青海卫视,http://cdn.omeo.top/ysp.php?pid=600190406&defn=fhd&proxy=1
+黑龙江卫视,http://cdn.omeo.top/ysp.php?pid=600002498&defn=fhd&proxy=1
 服务状态,#genre#
-更新时间｜2026-12-15T16:40:18+0800,webview://javascript:void(0);
-请求时间｜2026-12-15T16:40:43+0800,webview://javascript:void(0);
+更新时间｜2026-12-15T16:55:12+0800,webview://javascript:void(0);
+请求时间｜2026-12-15T16:55:32+0800,webview://javascript:void(0);
 请求地址｜::1,webview://javascript:void(0);
 推荐应用｜天光云影,webview://https://t.me/mytv_android_release
 推荐应用｜电视直播,webview://https://github.com/mytv-android/mytv-android/releases/tag/V2.0.0.200#webview://https://t.me/mytv_android_channel
