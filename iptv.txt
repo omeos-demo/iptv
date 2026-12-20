@@ -1,6 +1,6 @@
 默认分组,#genre#
-陕西卫视,http://stream.snrtv.com/sxbc-star-sCEGPW.m3u8
-农林卫视,http://stream.snrtv.com/sxbc-nl-bdntuZ.m3u8
+陕西卫视,http://stream.snrtv.com/sxbc-star-gipsJR.m3u8
+农林卫视,http://stream.snrtv.com/sxbc-nl-ilzDO3.m3u8
 CCTV1,https://itv.1920.qzz.io/api/ysp.php?id=cctv1
 CCTV2,https://itv.1920.qzz.io/api/ysp.php?id=cctv2
 CCTV3,https://itv.1920.qzz.io/api/ysp.php?id=cctv3
@@ -238,8 +238,8 @@ CGTN 阿语,http://cdn.omeo.top/_/ysp/cgtnar.m3u8
 黑龙江卫视,http://cdn.omeo.top/ysp.php?pid=600002498&defn=fhd&proxy=1
 黑龙江卫视,http://cdn.omeo.top/_/ysp/hljws.m3u8
 服务状态,#genre#
-更新时间｜2026-12-21T02:44:53+0800,webview://javascript:void(0);
-请求时间｜2026-12-21T02:45:20+0800,webview://javascript:void(0);
+更新时间｜2026-12-21T03:52:38+0800,webview://javascript:void(0);
+请求时间｜2026-12-21T03:53:05+0800,webview://javascript:void(0);
 请求地址｜::1,webview://javascript:void(0);
 推荐应用｜天光云影,webview://https://t.me/mytv_android_release
 推荐应用｜电视直播,webview://https://github.com/mytv-android/mytv-android/releases/tag/V2.0.0.200#webview://https://t.me/mytv_android_channel
