@@ -47,80 +47,6 @@ CCTV17,https://itv.1920.qzz.io/api/ysp.php?id=cctv17
 陕西卫视,https://itv.1920.qzz.io/api/ysp.php?id=shanxiws
 青海卫视,https://itv.1920.qzz.io/api/ysp.php?id=qhws
 西藏卫视,https://itv.1920.qzz.io/api/ysp.php?id=xzws
-CCTV1,http://194.147.100.152/jsy/p3.php?id=X-iMtc-wV2VOZnwD7_tV4A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV2,http://194.147.100.152/jsy/p3.php?id=skNHhnjDM0zv6aoLGME2cA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV3,http://194.147.100.152/jsy/p3.php?id=UWMl6__RTowc5jfaGB1JIA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV4,http://194.147.100.152/jsy/p3.php?id=DHCDctmPFxNLc0DA55CK2g&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV5,http://194.147.100.152/jsy/p3.php?id=uc6FSKZCdlGNDMczSvet6g&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV5+,http://194.147.100.152/jsy/p3.php?id=TlnxKIObEiDITXC0qtcjvQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV6,http://194.147.100.152/jsy/p3.php?id=oI_lhkfkinVQ-NLjs9T1rw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV7,http://194.147.100.152/jsy/p3.php?id=hnRT_AAa5iKrWjAmjXB41A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV8,http://194.147.100.152/jsy/p3.php?id=x79wP6Gxa1PPug-GYhlfhA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV9,http://194.147.100.152/jsy/p3.php?id=g5V0s10toGuF1WCYxx2s9w&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV10,http://194.147.100.152/jsy/p3.php?id=Ld5k5teuL5TCQ9YZx8_2Sg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV11,http://194.147.100.152/jsy/p3.php?id=hdTWtgSNmFC1sYy-1_bn7A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV12,http://194.147.100.152/jsy/p3.php?id=TFgPRqS7Cf9s8uV5_neVyw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV13,http://194.147.100.152/jsy/p3.php?id=IkvK73gxEnW4C7fgRwyfaA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV14,http://194.147.100.152/jsy/p3.php?id=AQld2UCmZ_p3dM4y35zX6A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV15,http://194.147.100.152/jsy/p3.php?id=GD4vhZjjA6YpTKxrvCxyeA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV16,http://194.147.100.152/jsy/p3.php?id=urfJJAXa_i6EtqIfn4FQMg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV17,http://194.147.100.152/jsy/p3.php?id=6FP7z3hP_pEJqg6j_wr6ew&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-北京卫视,http://194.147.100.152/jsy/p3.php?id=ha0GKBSIOjAJTgfJibGdng&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-东方卫视,http://194.147.100.152/jsy/p3.php?id=sr7WWDw4HKK9c9eXIr0Xjg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-江苏卫视,http://194.147.100.152/jsy/p3.php?id=rcCYZVuZgStfDEBznICqbg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-浙江卫视,http://194.147.100.152/jsy/p3.php?id=YD7Lxxn71vhnz_tqeLq8Gg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-广东卫视,http://194.147.100.152/jsy/p3.php?id=5Ip1ykgN-EBjp8uWS6nX0Q&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-湖南卫视,http://194.147.100.152/jsy/p3.php?id=nC46dw7_XguQmFrpoE5kmw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-天津卫视,http://194.147.100.152/jsy/p3.php?id=eHfsHtX-67gjiDMeToo-PQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-重庆卫视,http://194.147.100.152/jsy/p3.php?id=3ovLrD6qm2J_MJzaV2W-hw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-黑龙江卫视,http://194.147.100.152/jsy/p3.php?id=hQZTGxtpmgsTaXyoWmasTA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-吉林卫视,http://194.147.100.152/jsy/p3.php?id=uXrpupvIlGbCKn6XzyvAZg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-辽宁卫视,http://194.147.100.152/jsy/p3.php?id=Z3m8xO8RfNGS4YoZsGMjnQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-内蒙古卫视,http://194.147.100.152/jsy/p3.php?id=QSYfUrbCzBqMLC_8fzrCVQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-宁夏卫视,http://194.147.100.152/jsy/p3.php?id=Fz1hq2009aRAEnGuVjYn6g&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-甘肃卫视,http://194.147.100.152/jsy/p3.php?id=Isloe0G02-X0Z4xt49nJmA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-青海卫视,http://194.147.100.152/jsy/p3.php?id=dxqG8CYr8LsKvvb_f4N6yg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-陕西卫视,http://194.147.100.152/jsy/p3.php?id=nu84OlvFDFmnRrzpQqCDxw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-河北卫视,http://194.147.100.152/jsy/p3.php?id=aUc_8jf1ysoILOoLGzHKbA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-山西卫视,http://194.147.100.152/jsy/p3.php?id=xNDLorD5vvuJq_UfGFb9mg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-山东卫视,http://194.147.100.152/jsy/p3.php?id=oxAUaOKWBMzDwpZjI-Ud0g&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-安徽卫视,http://194.147.100.152/jsy/p3.php?id=WcOykm93r_TWDXrRXZcJoA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-河南卫视,http://194.147.100.152/jsy/p3.php?id=MUKgMxM0JhEVB1E0NEkPDQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-湖北卫视,http://194.147.100.152/jsy/p3.php?id=wkqmdsvfi3BTEetBM0ujdw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-江西卫视,http://194.147.100.152/jsy/p3.php?id=UzGrbx6hRt79TeM3ep6I3A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-东南卫视,http://194.147.100.152/jsy/p3.php?id=JoWsTF5uP5vdcpg4XFBNyQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-深圳卫视,http://194.147.100.152/jsy/p3.php?id=XnZyzzVRhI-vZwUe9c4Gug&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-广西卫视,http://194.147.100.152/jsy/p3.php?id=7FMNKovzA702-P7wrURU5Q&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-云南卫视,http://194.147.100.152/jsy/p3.php?id=9WSKeZGKGVtPxCunJ0lGvQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-贵州卫视,http://194.147.100.152/jsy/p3.php?id=bvL6EyiNZDv_efQmRE07ow&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-四川卫视,http://194.147.100.152/jsy/p3.php?id=tK6cMZCdS9owF34KrTmuXw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-新疆卫视,http://194.147.100.152/jsy/p3.php?id=3lUyRiuj6pVsO9gG2gzh5A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-兵团卫视,http://194.147.100.152/jsy/p3.php?id=YrasXwljgQvzlGbfhaXNlA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-西藏卫视,http://194.147.100.152/jsy/p3.php?id=5DDtBFlhQ6saGndpiYQEWA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-海南卫视,http://194.147.100.152/jsy/p3.php?id=EyCxIPAtN6qeQrxneDrJcA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-1 HD,http://194.147.100.152/jsy/p3.php/?id=mUjHVFBSagu0mfKK-4pALA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-2 HD,http://194.147.100.152/jsy/p3.php/?id=4qEeoyi6tvQ4R9StCLPW0A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-3 HD,http://194.147.100.152/jsy/p3.php/?id=7iMQB7F2oXAhuP8u7o7tmg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-4 HD,http://194.147.100.152/jsy/p3.php/?id=rxsmpe3y95y7SEX7ixCIBw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-5 HD,http://194.147.100.152/jsy/p3.php/?id=gxTdbKl7AHnm53xJ8UHcNw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-6 HD,http://194.147.100.152/jsy/p3.php/?id=QBiPoAyOjwun-9bSs1Vjhw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-7 HD,http://194.147.100.152/jsy/p3.php/?id=3Kd9mOLsIpCueQoG_-j-6w&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-8 HD,http://194.147.100.152/jsy/p3.php/?id=29wyAbBUcAPYAiUTyTVf4w&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-9 HD,http://194.147.100.152/jsy/p3.php/?id=STr3ZjEnGg9-C3uovoYxvA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-10 HD,http://194.147.100.152/jsy/p3.php/?id=MsDNTgSFMgOVCSHAmQwftA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-11 HD,http://194.147.100.152/jsy/p3.php/?id=4dk4yXD5Fe6Y_V7q82-SnA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-12 HD,http://194.147.100.152/jsy/p3.php/?id=-BudtFhN1-LU80RbtMd48A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-13 HD,http://194.147.100.152/jsy/p3.php/?id=VWhlr3DFjTUjUjzbhNzX7A&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-14 HD,http://194.147.100.152/jsy/p3.php/?id=uMGzXtYRb_GSmbEWQf66qA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-15 HD,http://194.147.100.152/jsy/p3.php/?id=lV_C4oa6_jRP6nV-iTsoAw&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-16 HD,http://194.147.100.152/jsy/p3.php/?id=wy6AEL38ZjgKKThwWdexpQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-17 HD,http://194.147.100.152/jsy/p3.php/?id=wDvswG3UlcpA_KRyl2FiXA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-5+HD,http://194.147.100.152/jsy/p3.php/?id=L7UDAXfjgEy_JaJrJArOtA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CHC影迷電影,http://194.147.100.152/jsy/p3.php/?id=PZmHDDXEKbvS8_Sg17FVrQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CHC家庭影院,http://194.147.100.152/jsy/p3.php/?id=RytvmxS05T3KkD2mHltzVQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CHC動作電影,http://194.147.100.152/jsy/p3.php/?id=ZJYZa5VbQA44BzGzf_dHNg&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-5+,http://194.147.100.152/jsy/p3.php/?id=L7UDAXfjgEy_JaJrJArOtA&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
-CCTV-16,http://194.147.100.152/jsy/p3.php/?id=wy6AEL38ZjgKKThwWdexpQ&uid=l1.UBu_RDMhrsRGZOg8QZ_BZPWN-nCMp9h5WKBL1d2EM_7GtqGlAyw
 CCTV-1 综合,http://cdn.omeo.top/ysp.php?pid=600001859&defn=fhd&proxy=1
 CCTV-1 综合,http://cdn.omeo.top/_/ysp/cctv1.m3u8
 CCTV-2 财经,http://cdn.omeo.top/ysp.php?pid=600001800&defn=fhd&proxy=1
@@ -238,8 +164,8 @@ CGTN 阿语,http://cdn.omeo.top/_/ysp/cgtnar.m3u8
 黑龙江卫视,http://cdn.omeo.top/ysp.php?pid=600002498&defn=fhd&proxy=1
 黑龙江卫视,http://cdn.omeo.top/_/ysp/hljws.m3u8
 服务状态,#genre#
-更新时间｜2026-12-21T23:30:20+0800,webview://javascript:void(0);
-请求时间｜2026-12-21T23:30:46+0800,webview://javascript:void(0);
+更新时间｜2026-12-22T00:31:18+0800,webview://javascript:void(0);
+请求时间｜2026-12-22T00:31:48+0800,webview://javascript:void(0);
 请求地址｜::1,webview://javascript:void(0);
 推荐应用｜天光云影,webview://https://t.me/mytv_android_release
 推荐应用｜电视直播,webview://https://github.com/mytv-android/mytv-android/releases/tag/V2.0.0.200#webview://https://t.me/mytv_android_channel
